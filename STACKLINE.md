@@ -5,8 +5,8 @@ Independent Stackline maintenance of `pg-copy-streams@7.0.0`. Original authors, 
 ## Install and migrate
 
 ```sh
-npm install @stackline/pg-copy-streams@1.0.5
-npm install pg-copy-streams@npm:@stackline/pg-copy-streams@1.0.5
+npm install @stackline/pg-copy-streams@1.0.6
+npm install pg-copy-streams@npm:@stackline/pg-copy-streams@1.0.6
 ```
 
 The second form retains the historical dependency key and imports. The release version is independent from the upstream API version. Embedded upstream version strings stay unchanged unless a documented source rebuild requires otherwise.
